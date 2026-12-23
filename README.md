@@ -1,15 +1,8 @@
 # cliproxy-plugins
 
-Third-party plugin registry for [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI).
+This registry is no longer updated.
 
-## Usage
+- **Kiro**: install it from the official CLIProxyAPI plugin store, or see [kiro-cpa-plugin](https://github.com/nguyenha935/kiro-cpa-plugin).
+- **Manager Key Pro**: see [manager-key-pro](https://github.com/nguyenha935/manager-key-pro).
 
-Add to your CPA `config.yaml`:
-
-```yaml
-plugins:
-  store-sources:
-    - "https://raw.githubusercontent.com/nguyenha935/cliproxy-plugins/main/registry.json"
-```
-
-Then open the Plugin Store UI and install any listed plugin.
+If your CPA `config.yaml` still lists this registry under `plugins.store-sources`, you can remove that line.
